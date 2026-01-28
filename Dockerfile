@@ -1,4 +1,4 @@
-FROM alpine
+FROM alpine:3.23.3
 MAINTAINER support@tutum.co
 
 RUN apk --update add logrotate
